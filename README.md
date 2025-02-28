@@ -1,1 +1,1 @@
-# Nix COnfig Git ❄️
+# Nix Config Git ❄️
